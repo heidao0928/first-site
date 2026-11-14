@@ -3,16 +3,16 @@ window.RESOURCE_DATA = {
   "updated": "2026-10-31",
   "items": [
     {
-      "name": "Anamnesis v7.57.0.0",
+      "name": "Anamnesis v7.58.0.1",
       "tags": [
         "解压",
         "插件"
       ],
-      "desc": "7.57 版本（gpose 内换武器）",
+      "desc": "7.58 版本（gpose 内换武器）",
       "link": "",
       "file": {
         "kind": "download",
-        "href": "https://wwawr.lanzouc.com/iic2s4e59kxg",
+        "href": "https://wwawr.lanzoup.com/itqn14fy1uaf",
         "hint": "提取码 ff14"
       }
     },
