@@ -814,10 +814,21 @@
 
     // 分类置顶
     var catFeatured = data.catFeatured || {};
+    // 一个分类可以挂多条置顶：值兼容「字符串」和「数组」
+    function coversOfCat(cat) {
+      var v = catFeatured[cat];
+      if (!v) return [];
+      return Array.isArray(v) ? v : [v];
+    }
+
     if (catBox) {
       catBox.innerHTML = Object.keys(catFeatured)
-        .map(function (cat) {
-          var cover = catFeatured[cat];
+        .reduce(function (acc, cat) {
+          return acc.concat(coversOfCat(cat).map(function (c) { return { cat: cat, cover: c }; }));
+        }, [])
+        .map(function (entry) {
+          var cat = entry.cat;
+          var cover = entry.cover;
           var item = byCover[cover];
           if (!item) return "";
           var extra = cat === "other" ? " tut-featured__item--sm" : "";
@@ -837,7 +848,9 @@
     // 宫格（全部置顶的卡不进宫格）
     var catPin = {};
     Object.keys(catFeatured).forEach(function (cat) {
-      catPin[catFeatured[cat]] = cat;
+      coversOfCat(cat).forEach(function (cover) {
+        catPin[cover] = cat;
+      });
     });
 
     grid.innerHTML = data.items

@@ -2918,8 +2918,9 @@ pre {
 }
 /* 分类里的置顶大卡：只显示一张，比宫格明显大一点 */
 .tut-featured.tut-featured--cat {
-  grid-template-columns: minmax(0, 34rem);
-  margin-bottom: 1.3rem;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 22rem));
+  justify-content: start;
+  max-width: 46rem;
 }
 
 .tut-featured--cat .tut-featured__title {
