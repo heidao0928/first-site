@@ -8,9 +8,9 @@ window.TUTORIAL_DATA = {
     "c49"
   ],
   "catFeatured": {
+    "ana": "c48",
     "other": "c02",
     "weiyue": "c19",
-    "ana": "c48",
     "brio": "c49"
   },
   "items": [
