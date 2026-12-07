@@ -1,6 +1,6 @@
 /* 教程数据：由 admin.html 维护，也可直接手改 */
 window.TUTORIAL_DATA = {
-  "updated": "2026-10-31",
+  "updated": "2026-12-08",
   "featured": [
     "c02",
     "c19",
@@ -14,6 +14,15 @@ window.TUTORIAL_DATA = {
     "brio": "c49"
   },
   "items": [
+    {
+      "cover": "c53",
+      "title": "新版 ana 程序安装",
+      "date": "2026-12-08",
+      "cats": [
+        "ana"
+      ],
+      "link": "https://xhslink.cn/o/4nXlGyGVTFf"
+    },
     {
       "cover": "c02",
       "title": "旋转吧大喵 · 4k 拍照插件",
