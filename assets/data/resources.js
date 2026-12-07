@@ -3,12 +3,25 @@ window.RESOURCE_DATA = {
   "updated": "2026-10-31",
   "items": [
     {
+      "name": "Anamnesis 安装程序",
+      "tags": [
+        "插件 安装"
+      ],
+      "desc": "从v7.58.1版本开始，Anamnesis从独立便携程序转变为安装版程序。右键安装",
+      "link": "",
+      "file": {
+        "kind": "download",
+        "href": "https://pan.baidu.com/s/1LWAGI5sriibA8BjYePkVSA?pwd=ff14",
+        "hint": "ff14"
+      }
+    },
+    {
       "name": "Anamnesis v7.58.0.1",
       "tags": [
         "解压",
         "插件"
       ],
-      "desc": "7.58 版本（gpose 内换武器）",
+      "desc": "独立便携程序（压缩包解压使用）",
       "link": "",
       "file": {
         "kind": "download",
@@ -93,6 +106,17 @@ window.RESOURCE_DATA = {
       }
     },
     {
+      "name": "种族幼体表格",
+      "tags": [
+        "表格"
+      ],
+      "desc": "",
+      "link": "https://docs.qq.com/sheet/DYWd2Yk92anZQbmFP?tab=BB08J2",
+      "file": {
+        "kind": "none"
+      }
+    },
+    {
       "name": "TexTools",
       "tags": [
         "插件",
@@ -100,17 +124,6 @@ window.RESOURCE_DATA = {
       ],
       "desc": "安装 mod 时右上角把 safe 点成 unsafe 官网：",
       "link": "https://www.ffxiv-textools.net/",
-      "file": {
-        "kind": "none"
-      }
-    },
-    {
-      "name": "种族幼体表格",
-      "tags": [
-        "表格"
-      ],
-      "desc": "",
-      "link": "https://docs.qq.com/sheet/DYWd2Yk92anZQbmFP?tab=BB08J2",
       "file": {
         "kind": "none"
       }
