@@ -5,7 +5,8 @@ window.RESOURCE_DATA = {
     {
       "name": "Anamnesis 安装程序",
       "tags": [
-        "插件 安装"
+        "安装",
+        "插件"
       ],
       "desc": "从v7.58.1版本开始，Anamnesis从独立便携程序转变为安装版程序。右键安装",
       "link": "",
