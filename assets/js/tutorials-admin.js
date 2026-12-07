@@ -426,6 +426,24 @@
   if (el.save) el.save.addEventListener("click", save);
   if (el.addBtn) el.addBtn.addEventListener("click", addItem);
 
+  /* 一个分类只能有一个置顶：改了这行，自动清掉同分类的其他行 */
+  el.list.addEventListener("change", function (event) {
+    var select = event.target.closest('[data-field="catPin"]');
+    if (!select) return;
+    var cat = select.value;
+    if (!cat) return;
+
+    collect();
+    var row = select.closest(".admin__row");
+    var index = Number(row.getAttribute("data-index"));
+
+    state.items.forEach(function (item, i) {
+      if (i !== index && item.catPin === cat) item.catPin = "";
+    });
+    render();
+    status("「" + cat + "」的置顶已经换成这一条", "ok");
+  });
+
   el.list.addEventListener("click", function (event) {
     var button = event.target.closest("[data-act]");
     if (!button) return;
